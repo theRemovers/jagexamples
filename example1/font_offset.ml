@@ -6,7 +6,7 @@ let pixel_to_bytes n = n * 2
 
 let rec idx letters c =
   match c with 
-    | 'a'..'z' -> idx letters (Char.uppercase c)
+    | 'a'..'z' -> idx letters (Char.uppercase_ascii c)
     | c ->
 	let i = ref 0 in
 	let n = String.length letters in
