@@ -57,7 +57,7 @@ reset:
 	$(JCP) -r || true
 
 clean:
-	rm -f *~ $(OBJS) $(PROJECT).{cof,bin,img,rom,abs} $(EXTRAS)
+	rm -f *~ $(OBJS) $(PROJECT).{cof,bin,img,rom,abs} $(EXTRAS) .depend
 
 .depend: $(SRCC)
 	$(CC) $(CFLAGS) -MM $(SRCC) > .depend || [ "$(SRCC)" = "" ]
